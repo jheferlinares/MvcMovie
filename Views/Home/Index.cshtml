@@ -1,0 +1,35 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to Jhefersson Linares Movies</h1>
+    <p class="lead">Your personal movie collection manager</p>
+    <hr />
+    <div class="row mt-4">
+        <div class="col-md-6 offset-md-3">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Get Started</h5>
+                    <p class="card-text">Manage your movie collection with our easy-to-use application.</p>
+                    <a asp-controller="Movies" asp-action="Index" class="btn btn-primary btn-lg">View Movies</a>
+                    <a asp-controller="Movies" asp-action="Create" class="btn btn-success btn-lg">Add New Movie</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row mt-4">
+        <div class="col-md-8 offset-md-2">
+            <div class="alert alert-info">
+                <h5>Features:</h5>
+                <ul class="text-left">
+                    <li>Add, edit, and delete movies</li>
+                    <li>Search movies by title</li>
+                    <li>Filter by genre and year</li>
+                    <li>View movie details</li>
+                    <li>Data validation</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
